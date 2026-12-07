@@ -1279,10 +1279,10 @@ function mensagem({ico="&#10003;",tit,txt,btn,acao,zap}){
   abrirGate("msg");
 }
 function emAnalise(nome,zap){
-  mensagem({ico:"&#8987;",tit:"Valide seu cadastro",
-    txt:(nome?nome.split(" ")[0]+", para":"Para")+" baixar as fotos e começar a vender, seu cadastro precisa ser validado pela equipe DBAESSE. Em caso de dúvidas, fale com o nosso suporte.",
+  mensagem({ico:"&#8987;",tit:"Vagas preenchidas",
+    txt:(nome?nome.split(" ")[0]+", com":"Com")+" o alto volume de vendas, nossos estoques estão baixos e não temos mais vagas para o Drop este ano. Seu cadastro ficou salvo e, assim que abrirmos novas vagas, entraremos em contato com você.",
     btn:"Ver os modelos enquanto isso",acao:fecharGate,
-    zap:"Olá! Fiz meu cadastro no Drop DBAESSE e gostaria de validar meu acesso às fotos. Meu WhatsApp: "+zap});
+    zap:"Olá! Fiz meu cadastro no Drop DBAESSE e quero ficar na lista de espera. Meu WhatsApp: "+zap});
 }
 function liberadoMsg(nome){
   mensagem({tit:"Acesso liberado",txt:"Pronto"+(nome?", "+nome.split(" ")[0]:"")+"! Agora é só baixar as fotos e anunciar.",
